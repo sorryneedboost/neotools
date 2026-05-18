@@ -1,0 +1,12 @@
+{
+  "name": "neotools",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Tray-first Windows quality-of-life toolkit.",
+  "scripts": {
+    "build": "dotnet build ./NeoTools/NeoTools.csproj",
+    "publish": "dotnet publish ./NeoTools/NeoTools.csproj -c Release -r win-x64",
+    "icon": "powershell -ExecutionPolicy Bypass -File ./scripts/Generate-AppIcon.ps1",
+    "stage:ffmpeg": "powershell -ExecutionPolicy Bypass -File ./scripts/Stage-FfmpegSlim.ps1"
+  }
+}
