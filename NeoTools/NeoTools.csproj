@@ -1,0 +1,38 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.17763.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RuntimeIdentifier>win-x64</RuntimeIdentifier>
+    <SelfContained>true</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <EnableCompressionInSingleFile>true</EnableCompressionInSingleFile>
+    <IncludeNativeLibrariesForSelfExtract>true</IncludeNativeLibrariesForSelfExtract>
+    <IncludeAllContentForSelfExtract>true</IncludeAllContentForSelfExtract>
+    <ApplicationIcon>Assets\NeoTools.ico</ApplicationIcon>
+  </PropertyGroup>
+
+  <PropertyGroup Condition="'$(Configuration)' == 'Release'">
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <EmbeddedResource
+      Include="tools\ffmpeg\win-x64\slim\ffmpeg.exe"
+      Condition="Exists('tools\ffmpeg\win-x64\slim\ffmpeg.exe')"
+      LogicalName="NeoTools.Ffmpeg.WinX64.Slim.ffmpeg.exe" />
+    <EmbeddedResource
+      Include="tools\ffmpeg\win-x64\slim\LICENSE"
+      Condition="Exists('tools\ffmpeg\win-x64\slim\LICENSE')"
+      LogicalName="NeoTools.Ffmpeg.WinX64.Slim.LICENSE" />
+    <EmbeddedResource
+      Include="tools\ffmpeg\win-x64\slim\README.ffmpeg.md"
+      Condition="Exists('tools\ffmpeg\win-x64\slim\README.ffmpeg.md')"
+      LogicalName="NeoTools.Ffmpeg.WinX64.Slim.README" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,12 @@
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+NeoTools/bin/
+NeoTools/obj/
+NeoTools/tools/ffmpeg/win-x64/slim/ffmpeg.exe
+NeoTools/tools/ffmpeg/win-x64/slim/LICENSE
+NeoTools/tools/ffmpeg/win-x64/slim/README.ffmpeg.md
+NeoTools/tools/ffmpeg/win-x64/slim/SOURCE.txt
